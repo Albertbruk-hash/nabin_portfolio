@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#56f0ff"/><stop offset=".38" stop-color="#1c7cff"/><stop offset="1" stop-color="#071021"/></radialGradient>
+    <linearGradient id="l" x1="0" x2="1"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="720" height="720" rx="160" fill="#050b18"/>
+  <circle cx="360" cy="360" r="285" fill="url(#g)" opacity=".72"/>
+  <g fill="none" stroke="url(#l)" stroke-width="5" opacity=".75" filter="url(#glow)">
+    <path d="M148 244h114l58 72h82l70-96h100"/>
+    <path d="M126 468h132l76-82h84l58 70h122"/>
+    <path d="M206 152v72M514 520v76M360 96v96M360 528v96"/>
+    <circle cx="262" cy="244" r="13"/><circle cx="402" cy="316" r="13"/><circle cx="472" cy="220" r="13"/><circle cx="334" cy="386" r="13"/><circle cx="476" cy="456" r="13"/>
+  </g>
+  <text x="50%" y="52%" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="156" font-weight="800" fill="#ffffff" filter="url(#glow)">NP</text>
+  <text x="50%" y="66%" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#c9f7ff">Communication Engineering</text>
+</svg>

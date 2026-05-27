@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#09090b"/><stop offset=".55" stop-color="#102a38"/><stop offset="1" stop-color="#071021"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="5" opacity=".5"><path d="M260 220h180l70 90h170l90-110h170"/><path d="M260 510h210l80-100h140l90 85h160"/></g>
+  <g filter="url(#glow)"><rect x="455" y="245" width="290" height="235" rx="40" fill="#0f172a" stroke="#67e8f9" stroke-width="5"/><path d="M515 360h170M575 300v120M625 300v120" stroke="#a7f3d0" stroke-width="10" stroke-linecap="round"/><circle cx="520" cy="530" r="18" fill="#22d3ee"/><circle cx="675" cy="530" r="18" fill="#22d3ee"/></g>
+  <g fill="#f0fdfa"><circle cx="260" cy="220" r="13"/><circle cx="440" cy="220" r="13"/><circle cx="770" cy="200" r="13"/><circle cx="940" cy="200" r="13"/><circle cx="260" cy="510" r="13"/><circle cx="940" cy="495" r="13"/></g>
+  <text x="70" y="118" fill="#fff" font-family="Inter, Arial" font-size="66" font-weight="800">IoT Waste Segregation</text>
+  <text x="72" y="174" fill="#cbd5e1" font-family="Inter, Arial" font-size="28">Sensor-enabled plastic and metal sorting with IoT monitoring</text>
+</svg>

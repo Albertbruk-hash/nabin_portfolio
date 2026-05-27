@@ -1,0 +1,10 @@
+.claude/
+
+# Large files
+*.pptx
+SRC programs.pptx
+
+# Secrets and credentials
+.env
+test.txt
+update-dns.ps1
